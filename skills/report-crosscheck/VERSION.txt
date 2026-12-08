@@ -1,0 +1,3 @@
+report-crosscheck v1.0 · 2026-12-08
+원본 커밋: GitHub ykimyumi-ai/kstat-pm 브랜치 ccr-3630da2a-3lx2kn
+오류 주입 시험 12/12 · 원본 차단 0
