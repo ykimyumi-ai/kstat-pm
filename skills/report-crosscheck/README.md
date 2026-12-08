@@ -4,13 +4,20 @@
 절차와 판정 기준은 `SKILL.md`에 있다.
 
 ## 1. 설치 (Claude Code / Cowork)
-1. 이 폴더의 `report-crosscheck.zip`을 받는다.
+1. 이 폴더의 report-crosscheck zip 가운데 `02_정본/정본대장.md`에서 상태가 「정본」인 판을 받는다.
 2. 압축을 풀어 `report-crosscheck` 폴더를 스킬 폴더에 넣는다.
    - 개인 전역: `C:\Users\<사용자>\.claude\skills\report-crosscheck\`
    - 과업 폴더 전용: `<과업 폴더>\.claude\skills\report-crosscheck\`
 3. Claude에게 「교차검수」 또는 「보고서 검수」를 요청하면 스킬이 불린다.
 
 필요한 것: Python 3.9 이상, `openpyxl`(그래프 xlsx 대조 시). 설치: `pip install openpyxl`
+
+### 저장 시 자동 실행 훅 (선택)
+보고서 hwpx를 저장할 때마다 자동으로 검사하려면 스킬 설치 뒤 한 번 실행한다:
+```
+python "%USERPROFILE%\.claude\skills\report-crosscheck\hooks\install_hook.py"
+```
+자세한 동작·제거 방법은 `hooks/README.md`.
 
 ## 2. 스크립트만 직접 쓰기
 ```

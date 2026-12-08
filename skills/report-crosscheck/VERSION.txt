@@ -1,3 +1,4 @@
-report-crosscheck v1.0 · 2026-12-08
-원본 커밋: GitHub ykimyumi-ai/kstat-pm 브랜치 ccr-3630da2a-3lx2kn
-오류 주입 시험 12/12 · 원본 차단 0
+report-crosscheck v1.1 · 2026-12-08
+변경: 저장 시 자동 교차검수 훅(hooks/) 추가
+원본: GitHub ykimyumi-ai/kstat-pm 브랜치 ccr-3630da2a-3lx2kn
+시험: 오류 주입 12/12 · 원본 차단 0 · 훅 시험 7/7
