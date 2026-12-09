@@ -1,0 +1,10 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      { "matcher": "Write|Edit",
+        "hooks": [{ "type": "command", "command": "python \"E:\\클로드작업\\_AGENT\\hooks\\원본보호.py\"" }] },
+      { "matcher": "Bash",
+        "hooks": [{ "type": "command", "command": "python \"E:\\클로드작업\\_AGENT\\hooks\\명령차단.py\"" }] }
+    ]
+  }
+}
